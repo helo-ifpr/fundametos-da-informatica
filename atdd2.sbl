@@ -1,0 +1,20 @@
+$DECIMAL
+
+LOAD 28     
+
+SUB 25       
+JS 5
+
+LOAD 1   
+HLT
+
+LOAD 20      
+SUB @-6      
+JZ
+
+LOAD -1     
+HLT
+
+
+LOAD 0      
+HLT
